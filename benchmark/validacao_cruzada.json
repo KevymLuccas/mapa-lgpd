@@ -1,0 +1,263 @@
+{
+  "CPF": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1507,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "brutils": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "stdnum": {
+        "divergencias": 9,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "sequência de dígitos repetidos: o mapa-lgpd rejeita de propósito",
+            "quantidade": 9,
+            "exemplos": [
+              "11111111111 (mapa-lgpd=False, stdnum=True)",
+              "22222222222 (mapa-lgpd=False, stdnum=True)",
+              "33333333333 (mapa-lgpd=False, stdnum=True)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "CNPJ": {
+    "amostras": 3009,
+    "validas_para_mapa_lgpd": 1511,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "brutils": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "stdnum": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      }
+    }
+  },
+  "PIS": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1558,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "brutils": {
+        "divergencias": 1,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "sequência de dígitos repetidos: o mapa-lgpd rejeita de propósito",
+            "quantidade": 1,
+            "exemplos": [
+              "00000000000 (mapa-lgpd=False, brutils=True)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "CNH": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1508,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      },
+      "brutils": {
+        "divergencias": 155,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "CNH com 1º resto >= 10: o DENATRAN aplica desconto de 2 no 2º DV; o brutils só aplica o desconto quando 'first_verificator > 9', o que nunca ocorre (o DV já foi reduzido a 0)",
+            "quantidade": 155,
+            "exemplos": [
+              "72942067006 (mapa-lgpd=True, brutils=False)",
+              "00303151800 (mapa-lgpd=True, brutils=False)",
+              "24947641908 (mapa-lgpd=True, brutils=False)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "TITULO_ELEITOR": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1511,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 63,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "título de SP/MG com resto 0: há duas convenções (DV 0 pela regra geral; DV 1 pela exceção histórica de SP/MG). O mapa-lgpd aceita as duas; validate-docbr só a geral; brutils só a exceção",
+            "quantidade": 63,
+            "exemplos": [
+              "904475150281 (mapa-lgpd=True, validate-docbr=False)",
+              "521455440281 (mapa-lgpd=True, validate-docbr=False)",
+              "152723110116 (mapa-lgpd=True, validate-docbr=False)"
+            ]
+          }
+        ]
+      },
+      "brutils": {
+        "divergencias": 50,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "título de SP/MG com resto 0: há duas convenções (DV 0 pela regra geral; DV 1 pela exceção histórica de SP/MG). O mapa-lgpd aceita as duas; validate-docbr só a geral; brutils só a exceção",
+            "quantidade": 50,
+            "exemplos": [
+              "111685950280 (mapa-lgpd=True, brutils=False)",
+              "207962480108 (mapa-lgpd=True, brutils=False)",
+              "677597270140 (mapa-lgpd=True, brutils=False)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "CNS": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1554,
+    "por_biblioteca": {
+      "validate-docbr": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      }
+    }
+  },
+  "LUHN": {
+    "amostras": 3010,
+    "validas_para_mapa_lgpd": 1554,
+    "por_biblioteca": {
+      "stdnum": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      }
+    }
+  },
+  "TELEFONE": {
+    "amostras": 3000,
+    "validas_para_mapa_lgpd": 1620,
+    "por_biblioteca": {
+      "brutils": {
+        "divergencias": 193,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "DDD inexistente no plano de numeração da Anatel: o brutils aceita qualquer DDD de 11 a 99",
+            "quantidade": 181,
+            "exemplos": [
+              "3627216959 (mapa-lgpd=False, brutils=True)",
+              "58925604678 (mapa-lgpd=False, brutils=True)",
+              "26950261340 (mapa-lgpd=False, brutils=True)"
+            ]
+          },
+          {
+            "causa": "número com 0 antes do DDD (notação 0DD + número): o mapa-lgpd remove o 0, o brutils rejeita",
+            "quantidade": 12,
+            "exemplos": [
+              "03127271067 (mapa-lgpd=True, brutils=False)",
+              "05431506894 (mapa-lgpd=True, brutils=False)",
+              "02135124859 (mapa-lgpd=True, brutils=False)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "CEP": {
+    "amostras": 3000,
+    "validas_para_mapa_lgpd": 2480,
+    "por_biblioteca": {
+      "brutils": {
+        "divergencias": 24,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "CEP fora das faixas atribuídas às UFs pelos Correios (ex.: prefixo 00xxx): o brutils só confere 8 dígitos",
+            "quantidade": 24,
+            "exemplos": [
+              "00158123 (mapa-lgpd=False, brutils=True)",
+              "00251906 (mapa-lgpd=False, brutils=True)",
+              "00025546 (mapa-lgpd=False, brutils=True)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "PLACA": {
+    "amostras": 3000,
+    "validas_para_mapa_lgpd": 1514,
+    "por_biblioteca": {
+      "brutils": {
+        "divergencias": 0,
+        "nao_explicadas": 0,
+        "causas": []
+      }
+    }
+  },
+  "EMAIL": {
+    "amostras": 3000,
+    "validas_para_mapa_lgpd": 1500,
+    "por_biblioteca": {
+      "brutils": {
+        "divergencias": 364,
+        "nao_explicadas": 0,
+        "causas": [
+          {
+            "causa": "rótulo de domínio começando/terminando em hífen: inválido pela RFC 1035, o brutils aceita",
+            "quantidade": 129,
+            "exemplos": [
+              "a@-b.com (mapa-lgpd=False, brutils=True)",
+              "a@-b.com (mapa-lgpd=False, brutils=True)",
+              "a@-b.com (mapa-lgpd=False, brutils=True)"
+            ]
+          },
+          {
+            "causa": "parte local começando ou terminando em ponto: inválido pela RFC 5322, o brutils aceita",
+            "quantidade": 118,
+            "exemplos": [
+              "a.@b.com (mapa-lgpd=False, brutils=True)",
+              "a.@b.com (mapa-lgpd=False, brutils=True)",
+              "a.@b.com (mapa-lgpd=False, brutils=True)"
+            ]
+          },
+          {
+            "causa": "pontos consecutivos: inválido pela RFC 5322 (dot-atom), o brutils aceita",
+            "quantidade": 117,
+            "exemplos": [
+              "a@b..com (mapa-lgpd=False, brutils=True)",
+              "a@b..com (mapa-lgpd=False, brutils=True)",
+              "a@b..com (mapa-lgpd=False, brutils=True)"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

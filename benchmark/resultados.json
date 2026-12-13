@@ -1,0 +1,192 @@
+{
+  "limiar": 0.5,
+  "itens_gabarito": 15243,
+  "iscas": 4225,
+  "iscas_que_dispararam_achado": 3,
+  "total": {
+    "vp": 14185,
+    "fp": 7,
+    "fn": 1058,
+    "precisao": 0.9995067643742954,
+    "revocacao": 0.9305910909925867
+  },
+  "por_tipo": {
+    "CPF": {
+      "rotulo": "CPF",
+      "gabarito": 1609,
+      "vp": 1609,
+      "fp": 3,
+      "fn": 0,
+      "precisao": 0.9981389578163772,
+      "revocacao": 1.0,
+      "f1": 0.999068612232226,
+      "checksum": true
+    },
+    "CNPJ": {
+      "rotulo": "CNPJ (inclui alfanumérico)",
+      "gabarito": 407,
+      "vp": 407,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": true
+    },
+    "RG": {
+      "rotulo": "RG",
+      "gabarito": 636,
+      "vp": 636,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": false
+    },
+    "CNH": {
+      "rotulo": "CNH (registro)",
+      "gabarito": 435,
+      "vp": 411,
+      "fp": 0,
+      "fn": 24,
+      "precisao": 1.0,
+      "revocacao": 0.9448275862068966,
+      "f1": 0.9716312056737589,
+      "checksum": true
+    },
+    "TITULO_ELEITOR": {
+      "rotulo": "Título de eleitor",
+      "gabarito": 355,
+      "vp": 336,
+      "fp": 0,
+      "fn": 19,
+      "precisao": 1.0,
+      "revocacao": 0.9464788732394366,
+      "f1": 0.9725036179450072,
+      "checksum": true
+    },
+    "PIS": {
+      "rotulo": "PIS/PASEP/NIT",
+      "gabarito": 367,
+      "vp": 336,
+      "fp": 0,
+      "fn": 31,
+      "precisao": 1.0,
+      "revocacao": 0.9155313351498637,
+      "f1": 0.9559032716927454,
+      "checksum": true
+    },
+    "CNS": {
+      "rotulo": "Cartão Nacional de Saúde (SUS)",
+      "gabarito": 337,
+      "vp": 337,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": true
+    },
+    "TELEFONE": {
+      "rotulo": "Telefone",
+      "gabarito": 2305,
+      "vp": 2125,
+      "fp": 0,
+      "fn": 180,
+      "precisao": 1.0,
+      "revocacao": 0.9219088937093276,
+      "f1": 0.9593679458239278,
+      "checksum": false
+    },
+    "EMAIL": {
+      "rotulo": "E-mail",
+      "gabarito": 1650,
+      "vp": 1650,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": false
+    },
+    "CEP": {
+      "rotulo": "CEP",
+      "gabarito": 1259,
+      "vp": 1259,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": false
+    },
+    "PLACA": {
+      "rotulo": "Placa de veículo",
+      "gabarito": 434,
+      "vp": 429,
+      "fp": 0,
+      "fn": 5,
+      "precisao": 1.0,
+      "revocacao": 0.988479262672811,
+      "f1": 0.9942062572421785,
+      "checksum": false
+    },
+    "CHAVE_PIX": {
+      "rotulo": "Chave Pix",
+      "gabarito": 151,
+      "vp": 151,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": false
+    },
+    "CARTAO_CREDITO": {
+      "rotulo": "Cartão de crédito",
+      "gabarito": 132,
+      "vp": 132,
+      "fp": 3,
+      "fn": 0,
+      "precisao": 0.9777777777777777,
+      "revocacao": 1.0,
+      "f1": 0.9887640449438202,
+      "checksum": true
+    },
+    "DATA_NASCIMENTO": {
+      "rotulo": "Data de nascimento",
+      "gabarito": 1668,
+      "vp": 1343,
+      "fp": 0,
+      "fn": 325,
+      "precisao": 1.0,
+      "revocacao": 0.8051558752997602,
+      "f1": 0.8920624377283294,
+      "checksum": false
+    },
+    "NOME": {
+      "rotulo": "Nome de pessoa",
+      "gabarito": 2654,
+      "vp": 2180,
+      "fp": 1,
+      "fn": 474,
+      "precisao": 0.9995414947271893,
+      "revocacao": 0.8214016578749058,
+      "f1": 0.9017580144777663,
+      "checksum": false
+    },
+    "DADO_SENSIVEL": {
+      "rotulo": "Possível dado sensível (art. 5º, II)",
+      "gabarito": 844,
+      "vp": 844,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0,
+      "f1": 1.0,
+      "checksum": false
+    }
+  },
+  "erros_varredura": []
+}

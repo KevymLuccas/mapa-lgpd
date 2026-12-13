@@ -1,0 +1,187 @@
+{
+  "tarja_versao": "0.12.0",
+  "arquivos": [
+    "atendimentos.txt",
+    "anotacoes.txt"
+  ],
+  "mapa_lgpd": {
+    "CPF": {
+      "gabarito": 67,
+      "vp": 67,
+      "fp": 2,
+      "fn": 0,
+      "precisao": 0.9710144927536232,
+      "revocacao": 1.0
+    },
+    "CNPJ": {
+      "gabarito": 32,
+      "vp": 32,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "CNS": {
+      "gabarito": 37,
+      "vp": 37,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "PIS": {
+      "gabarito": 67,
+      "vp": 36,
+      "fp": 0,
+      "fn": 31,
+      "precisao": 1.0,
+      "revocacao": 0.5373134328358209
+    },
+    "TITULO_ELEITOR": {
+      "gabarito": 55,
+      "vp": 36,
+      "fp": 0,
+      "fn": 19,
+      "precisao": 1.0,
+      "revocacao": 0.6545454545454545
+    },
+    "CNH": {
+      "gabarito": 55,
+      "vp": 31,
+      "fp": 0,
+      "fn": 24,
+      "precisao": 1.0,
+      "revocacao": 0.5636363636363636
+    },
+    "PLACA": {
+      "gabarito": 54,
+      "vp": 49,
+      "fp": 0,
+      "fn": 5,
+      "precisao": 1.0,
+      "revocacao": 0.9074074074074074
+    },
+    "PIX_EVP": {
+      "gabarito": 9,
+      "vp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "TELEFONE": {
+      "gabarito": 177,
+      "vp": 159,
+      "fp": 0,
+      "fn": 18,
+      "precisao": 1.0,
+      "revocacao": 0.8983050847457628
+    },
+    "CEP": {
+      "gabarito": 59,
+      "vp": 59,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "CARTAO_CREDITO": {
+      "gabarito": 41,
+      "vp": 41,
+      "fp": 3,
+      "fn": 0,
+      "precisao": 0.9318181818181818,
+      "revocacao": 1.0
+    }
+  },
+  "tarja": {
+    "CPF": {
+      "gabarito": 67,
+      "vp": 67,
+      "fp": 2,
+      "fn": 0,
+      "precisao": 0.9710144927536232,
+      "revocacao": 1.0
+    },
+    "CNPJ": {
+      "gabarito": 32,
+      "vp": 32,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "CNS": {
+      "gabarito": 37,
+      "vp": 37,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "PIS": {
+      "gabarito": 67,
+      "vp": 67,
+      "fp": 9,
+      "fn": 0,
+      "precisao": 0.881578947368421,
+      "revocacao": 1.0
+    },
+    "TITULO_ELEITOR": {
+      "gabarito": 55,
+      "vp": 55,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "CNH": {
+      "gabarito": 55,
+      "vp": 31,
+      "fp": 0,
+      "fn": 24,
+      "precisao": 1.0,
+      "revocacao": 0.5636363636363636
+    },
+    "PLACA": {
+      "gabarito": 54,
+      "vp": 54,
+      "fp": 12,
+      "fn": 0,
+      "precisao": 0.8181818181818182,
+      "revocacao": 1.0
+    },
+    "PIX_EVP": {
+      "gabarito": 9,
+      "vp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "TELEFONE": {
+      "gabarito": 177,
+      "vp": 121,
+      "fp": 12,
+      "fn": 56,
+      "precisao": 0.9097744360902256,
+      "revocacao": 0.6836158192090396
+    },
+    "CEP": {
+      "gabarito": 59,
+      "vp": 59,
+      "fp": 0,
+      "fn": 0,
+      "precisao": 1.0,
+      "revocacao": 1.0
+    },
+    "CARTAO_CREDITO": {
+      "gabarito": 41,
+      "vp": 41,
+      "fp": 3,
+      "fn": 0,
+      "precisao": 0.9318181818181818,
+      "revocacao": 1.0
+    }
+  }
+}

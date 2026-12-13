@@ -1,0 +1,32 @@
+# ambientes virtuais
+.venv*/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# testes e cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# saídas geradas (corpus sintético, relatórios, capturas)
+benchmark/corpus/
+benchmark/saida/
+relatorio-mapa-lgpd/
+*.png
+!docs/*.png
+
+# editores e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
