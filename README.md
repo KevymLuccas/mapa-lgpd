@@ -26,7 +26,7 @@ O mapa-lgpd é um **scanner e gerador de inventário**. O mascaramento é um rec
 Requer Python 3.10 ou superior.
 
 ```bash
-git clone <url-do-repositorio> mapa-lgpd
+git clone https://github.com/KevymLuccas/mapa-lgpd.git mapa-lgpd
 cd mapa-lgpd
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate    Windows: .venv\Scripts\activate
