@@ -8,6 +8,8 @@
 
 **Scanner e inventário de dados pessoais brasileiros para a LGPD.** O mapa-lgpd varre pastas, planilhas, dumps SQL e bancos de dados, encontra CPF, CNPJ (inclusive o alfanumérico de 2026), CNH, título de eleitor, PIS/PASEP/NIT, CNS, chave Pix, cartão, telefone, e-mail, CEP, placa, datas de nascimento, nomes e possíveis dados sensíveis, e gera um relatório HTML/JSON/CSV **por arquivo, tabela e coluna**. O relatório nunca traz o valor cru. Ele também gera cópias mascaradas ou pseudonimizadas dos arquivos.
 
+<p align="center"><img src="docs/terminal.png" alt="mapa-lgpd rodando no terminal" width="90%"></p>
+
 ![Relatório HTML gerado sobre o corpus sintético](docs/relatorio-exemplo.png)
 
 ## O que resolve
